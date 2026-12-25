@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔗 CONEXUS
+#  CONEXUS
 
 **A real-time collaborative virtual room platform**
 
@@ -10,7 +10,7 @@ Create shared virtual rooms, embed media, collaborate in real-time with cursors,
 
 ---
 
-## 🚀 Live Preview
+##  Live Preview
 
 ![CONEXUS Hero](./docs/hero.png)
 
@@ -18,50 +18,50 @@ Create shared virtual rooms, embed media, collaborate in real-time with cursors,
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---|---|
-| 🎥 Media Embedding | YouTube, Twitch, Spotify, SoundCloud support |
-| 🖱️ Live Cursors | Real-time user movement |
-| 📹 Screen Sharing | WebRTC peer-to-peer streaming |
-| 🎨 Whiteboard | Collaborative drawing canvas |
-| 📊 Polls | Live voting system |
-| ✅ Todo Lists | Shared tasks |
-| ⏱️ Timers | Synced countdowns |
-| 💬 Chat | Persistent room chat |
-| 🗺️ Minimap | Navigation support |
-| 🔐 Auth | JWT authentication |
-| ⚙️ Settings | Room configuration |
+|  Media Embedding | YouTube, Twitch, Spotify, SoundCloud support |
+|  Live Cursors | Real-time user movement |
+|  Screen Sharing | WebRTC peer-to-peer streaming |
+|  Whiteboard | Collaborative drawing canvas |
+|  Polls | Live voting system |
+|  Todo Lists | Shared tasks |
+|  Timers | Synced countdowns |
+|  Chat | Persistent room chat |
+|  Minimap | Navigation support |
+|  Auth | JWT authentication |
+|  Settings | Room configuration |
 
 ---
 
-## 🖼️ Product Showcase
+##  Product Showcase
 
-### 🧠 Main Interface
+###  Main Interface
 ![UI](./docs/cursors.png)
 
-### 🧩 Room Setup
+###  Room Setup
 ![Chat](./docs/controls.png)
 
-### 🖱️ Open canvas
+###  Open canvas
 ![Cursors](./docs/whiteboard.png)
 
-### 📊 Tools
+###  Tools
 ![Media](./docs/tools.png)
 
-### ⚙️ Settings
+###  Settings
 ![Whiteboard](./docs/settings.png)
 
-### 🎥 Media
+###  Media
 ![Tools](./docs/media.png)
 
-### 💬 Chat
+###  Chat
 ![Controls](./docs/chat.png)
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 <pre>
 conexus/
@@ -95,7 +95,7 @@ conexus/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ```
 bash:
@@ -106,7 +106,7 @@ npm run dev
 ```
 ---
 
-## 🛡️ Security
+##  Security
 
 ```
 JWT authentication
@@ -117,13 +117,13 @@ SQLite WAL safety
 ```
 ---
 
-## 🤝 Contributing
+##  Contributing
 ```
 Fork → Branch → Commit → PR
 ```
 ---
 
-## 📝 License
+##  License
 ```
 MIT License
 ```
@@ -139,6 +139,6 @@ No permission is granted to use, reproduce, modify, or distribute the CONEXUS br
 ```
 <div align="center">
 
-Built with ❤️ as a portfolio project
+Built as a portfolio project
 
 </div>
